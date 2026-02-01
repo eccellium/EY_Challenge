@@ -1,0 +1,45 @@
+Data Description
+A detailed description of the datasets and supplementary material can be found on this page. To help participants get started quickly and ensure smooth execution of the benchmark notebook, we are providing all of the datasets and supporting notebooks in a ZIP file. These resources will enable participants to run the benchmark notebook efficiently and view their initial scores on the leaderboard without delay.
+
+Please select one of the ZIP files below, depending on your selected development environment.
+
+(1) Snowflake.ZIP - This content should be used for model development on the Snowflake platform (highly recommended).
+
+(2) General.ZIP - This content should be used for model development in any general notebook development environment (e.g., Desktop Computer, AWS, Azure, Google).
+
+General Supplementary Material:
+
+The Participant Guidance document provides a detailed overview of key water quality parameters, relevant datasets, and suggestions for model development
+How to Get Started video
+Tips for Success video Tips for success.mp4
+Target dataset:
+
+Water quality dataset comprises three key parameters Total Alkalinity, Electrical Conductance, and Dissolved Reactive Phosphorus, measured across multiple river locations in South Africa between 2011 and 2015. Please find it here. water_quality_training_dataset.csv
+
+Feature datasets:
+
+Participants may use publicly available datasets to generate the features. The following are indicative examples and not mandatory:
+
+Moderate-resolution satellite datasets such as Landsat Level-2
+Climatic datasets such as TerraClimate
+While these examples are provided for reference, participants are free to use any publicly accessible dataset, as long as it is freely available and suitable for geospatial feature extraction.
+
+Submission dataset:
+
+A dataset of 200 points, each representing a unique combination of geographic coordinates and a specific date, for which water quality parameters (Total Alkalinity, Electrical Conductance, and Dissolved Reactive Phosphorus) need to be predicted. Please find it here. submission_template.csv
+
+Supplementary Material for Model Development on the Snowflake Platform:
+
+Snowflake Setup file and Getting Started Notebook for setting up environment and enabling external access snowflake_setup.sql GETTING_STARTED_NOTEBOOK.ipynb
+Benchmark Snowflake notebook where a sample model has been built by using challenge training data BENCHMARK_MODEL_NOTEBOOK_SNOWFLAKE.ipynb
+Snowflake notebook for Landsat data extraction and the creation of a data file to be used by the benchmark notebook LANDSAT_DATA_EXTRACTION_NOTEBOOK_SNOWFLAKE.ipynb
+Snowflake notebook for TerraClimate data extraction and the creation of a data file to be used by the benchmark notebook TERRACLIMATE_DATA_EXTRACTION_NOTEBOOK_SNOWFLAKE.ipynb
+Snowflake Notebook to demonstrate the use of Landsat data with cloud filtering LANDSAT_DEMONSTRATION_NOTEBOOK_SNOWFLAKE.ipynb
+Snowflake Notebook to demonstrate how to access the TerraClimate dataset TERRACLIMATE_DEMONSTRATION_NOTEBOOK_SNOWFLAKE.ipynb
+Supplementary Material for Model Development on a General Platform:
+
+Benchmark Jupyter notebook where a sample model has been built by using challenge training data Benchmark_Model_Notebook.ipynb
+Sample Jupyter notebook for Landsat data extraction and the creation of a data file to be used by the benchmark notebook Landsat_Data_Extraction_Notebook.ipynb
+Sample Jupyter notebook for TerraClimate data extraction and the creation of a data file to be used by the benchmark notebook TerraClimate_Data_Extraction_Notebook.ipynb
+Jupyter notebook to demonstrate the use of Landsat data with cloud filtering Landsat_Demonstration_Notebook.ipynb
+Jupyter notebook to demonstrate how to access the TerraClimate dataset TerraClimate_Demonstration_Notebook.ipynb

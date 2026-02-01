@@ -1,0 +1,55 @@
+Objective:
+
+The objective of this challenge is to develop a robust machine learning model capable of predicting water quality across various river locations in South Africa. In addition to accurate predictions, the model should also identify and emphasize the key factors that significantly influence water quality.
+
+Participants will be provided with a dataset containing three water quality parameters: total alkalinity, electrical conductance, and dissolved reactive phosphorus collected between 2011 and 2015 from approximately 200 river locations across South Africa. Each data point includes the geographic coordinates (latitude and longitude) of the sampling site, the date of collection, and the corresponding water quality measurements.
+
+Using this dataset, participants are expected to build a machine learning model to predict water quality parameters for a separate validation dataset, which includes locations from different regions not present in the training data. The challenge also encourages participants to explore feature importance and provide insights into the factors most strongly associated with variations in water quality.
+
+To get started, please follow the steps below:
+
+Step-1
+
+Review the ‘Participant Guidance” document. This document will give you a detailed description of the challenge objectives and the datasets.
+
+Step-2
+
+Sign up for a 120-day Snowflake trial account. The link is below and also on the Resources tab.
+
+https://signup.snowflake.com/?trial=student&cloud=aws&region=us-west-2&utm_source=data-for-good&utm_campaign=ey-data-challenge-2026&E6CCEE4CEB=CE41B9A187&template=setup_account_data_challenge_template
+
+NOTE: This is an optional step, but highly recommended. See the “Resources” tab for more information. Also, the highest highest-ranking team leveraging the Snowflake platform will be invited to attend the Snowflake Summit in San Francisco, CA, USA, June 1-4, 2026.
+
+Step-3
+
+Review the Data Description tab and download the data files needed for the challenge. This will include data files (CSV format), Python notebooks, and a Python requirements file (TXT format).
+
+NOTE: Those using Snowflake should download the specific package for Snowflake. This package includes an additional SQL file and a “Getting Started” notebook. Also, the other sample notebooks (Benchmark model, Landsat, TerraClimate) include specific updates for execution in the Snowflake environment.
+
+Step-4
+
+Upload all of the files into your desired programming environment.
+
+Step-5
+
+For those not using Snowflake, skip to Step-6.
+
+(5a) Review the Snowflake Getting Started guide (link below) to understand more about using the Snowflake environment for this challenge.
+
+https://www.snowflake.com/en/developers/guides/ey-ai-and-data-challenge/
+
+(5b) The files noted in Step-4 should be uploaded into the Project > Workspace area. Be sure to download the specific package for the Snowflake environment. Once the files are uploaded to the Workspace, then continue with the following steps
+
+(5c) Run the “Snowflake Setup” SQL file to prepare the environment. This includes steps to allow external access integration and Python library loading.
+
+(5d) Run the “Getting Started” notebook. This will confirm proper setup of the environment and run a simple satellite data demonstration.
+
+Step-6
+
+A sample Python notebook has been provided, demonstrating machine learning models built for each of the water quality parameters: total alkalinity, electrical conductance, and dissolved reactive phosphorus. These models, trained on the challenge dataset, are used to predict water quality parameters on a validation dataset which includes geolocations and dates from a different region.
+
+Participants should run this Benchmark Model notebook in their desired programming environment. Successful completion of this step will yield a valid submission file (CSV format) using the provided template. Upload this file to the EY AI & Data Challenge platform as your first submission. You will find this benchmark model achieves a preliminary R² score.
+
+Your task is to enhance the benchmark model by exploring and incorporating additional relevant features and optimizing both feature engineering and machine learning approaches. While the Landsat and TerraClimate datasets are available as starting points, you are encouraged to integrate any other publicly available datasets that could strengthen model performance.
+
+Your final leaderboard score will be based on the average R² score across all three water quality parameters. Throughout the challenge, you are expected to improve this score through creative data enrichment, thoughtful feature selection, and model optimization.

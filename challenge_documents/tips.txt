@@ -1,0 +1,20 @@
+Tip 1
+
+Participants are encouraged to experiment with different combinations of Landsat bands or even include data from other public satellite data sources. By creating mathematical combinations of bands, you can derive various spectral indices that capture surface and environmental characteristics.
+
+
+Tip 2
+
+In the data extraction process (performed in the dedicated extraction notebooks), a 100 m focal buffer was applied around each sampling location rather than using a single point. Participants may explore creating different focal buffers around the locations (e.g., 50 m, 150 m, etc.) during extraction. For example, if a 50 m buffer was used for “Band 2”, the extracted CSV values would reflect the average of “Band 2” within 50 meters of each location. This approach can help reduce errors associated with spatial autocorrelation.
+
+Tip 3
+
+We are developing individual models for each water quality parameter using a common set of features: SWIR22, NDMI, MNDWI, and PET. However, participants are encouraged to experiment with different feature combinations to build more robust machine learning models.
+
+Tips 4
+
+The Landsat data extraction process for all 9,319 locations typically requires 7+ hours when executed in a single run. During long executions, you may occasionally encounter API limits, timeout errors, or request failures. To avoid these interruptions, we recommend running the extraction in smaller batches.
+
+In this notebook, we provide a sample code snippet demonstrating how to extract data for the first 200 locations. Participants are encouraged to follow the same batching approach to extract data for all 9,319 locations safely and efficiently.
+
+We have already executed the full extraction for all 9,319 locations and saved the output to landsat_features_training.csv, which will be used in the benchmark notebook. Similarly, participants can extract Landsat features in batches, combine the batch outputs, and save the final merged dataset as landsat_features_training.csv to ensure the benchmark notebook runs smoothly.
